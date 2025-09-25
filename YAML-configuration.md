@@ -1,3 +1,5 @@
+## Minimal config
+
 ```yaml
 type: custom:compass-card
 indicator_sensors:
