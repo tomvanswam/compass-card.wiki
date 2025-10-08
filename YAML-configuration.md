@@ -274,6 +274,8 @@ value_sensors:
     units: degrees
 ```
 
+![largest](images/sections-12x8.png)
+
 ### Properties object
 
 | Name          | Type                                                    | Requirement  | Supported | Config | Description                   |
@@ -467,19 +469,19 @@ All values have been assigned specific css classes to be able to uniquely identi
 Use the layout tab of the card to set the size.
 
 * 12*3 (default)
-  * ![largest](images/sections-12x3.png)
+  * ![12x3](images/sections-12x3.png)
 
 * 12*4
-  * ![largest](images/sections-12x4.png)
+  * ![12x4](images/sections-12x4.png)
 
 * 3*6
-  * ![largest](images/sections-3x6.png)
+  * ![3x6](images/sections-3x6.png)
 
 * 2*3
-  * ![largest](images/sections-2x3.png)
+  * ![2x3](images/sections-2x3.png)
 
 * 12*8
-  * !*[largest](images/sections-12x8.png)
+  * ![12x8](images/sections-12x8.png)
 
 #### Masonry layout
 
