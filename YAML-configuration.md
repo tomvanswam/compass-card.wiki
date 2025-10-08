@@ -35,7 +35,7 @@ header:
 indicator_sensors:
   - sensor: sensor.wind_dir
     indicator:
-      type: arrow_inward
+      image: arrow_inward
 value_sensors:
   - sensor: sensor.wind_speed
 ```
@@ -53,7 +53,7 @@ indicator_sensors:
   - sensor: sun.sun
     attribute: azimuth
     indicator:
-      type: circle
+      image: circle
 value_sensors:
   - sensor: sun.sun
     attribute: elevation
@@ -74,7 +74,7 @@ indicator_sensors:
   - sensor: sun.sun
     attribute: azimuth
     indicator:
-      type: circle
+      image: circle
 value_sensors:
   - sensor: sun.sun
     attribute: elevation
@@ -94,7 +94,7 @@ indicator_sensors:
   - sensor: sun.sun
     attribute: azimuth
     indicator:
-      type: circle
+      image: circle
 value_sensors:
   - sensor: sun.sun
     attribute: elevation
@@ -117,7 +117,7 @@ indicator_sensors:
   - sensor: sun.sun
     attribute: azimuth
     indicator:
-      type: circle
+      image: circle
 value_sensors:
   - sensor: sun.sun
     attribute: elevation
@@ -333,7 +333,7 @@ indicator_sensors:
   - sensor: sun.sun
     attribute: azimuth
     indicator:
-      type: circle
+      image: circle
       color: orange
       show: false # default visibility (for state is less than the lowest dynamic_style.bands.from_value)
       dynamic_style:
