@@ -207,6 +207,7 @@ Store the background image in your `config/www/` folder (this maps to `/local/`)
 | dynamic_style      | Array of [dynamic style objects](#dynamic-style-object) | **Optional** | v1.0.0    | YAML   | Change style on entity values                                                                                                                                                                                                         |
 | offset_background  | boolean                                                 | **Optional** | v1.2.0    | YAML   | If `true` then image rotates with north offset (default), if `false` then image does not rotate with north offset                                                                                                                     |
 | show               | boolean                                                 | **Optional** | v1.0.0    | YAML   | Show object                                                                                                                                                                                                                           |
+| stroke_width       | number                                                  | **optional** | v3.0.0    | YAML   | Width of the circle in pixels (default 2)                                                                                                                                                                                             |
 
 ### Indicator Sensors object
 
@@ -236,10 +237,10 @@ Store the background image in your `config/www/` folder (this maps to `/local/`)
 
 | Name     | Type       | Requirement      | Supported                    | Config                        | Description                                                                                                                                              |
 | -------- | ---------- | ---------------- | ---------------------------- | ----------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| ~~type~~ | ~~string~~ | ~~**Optional**~~ | ~~v1.0.0~~ removed in v3.0.0 | ~~First visual, others YAML~~ | ~~One of `arrow_outward` (default), `arrow_inward`, `circle`, the shape of the indicator~~ When upgrading to v3.0.0, change the `type` key to `image`           |
+| ~~type~~ | ~~string~~ | ~~**Optional**~~ | ~~v1.0.0~~ removed in v3.0.0 | ~~First visual, others YAML~~ | ~~One of `arrow_outward` (default), `arrow_inward`, `circle`, the shape of the indicator~~ When upgrading to v3.0.0, change the `type` key to `image`    |
 | image    | string     | **Optional**     | v3.0.0                       | First visual, others YAML     | One of `arrow_outward` (default), `arrow_inward`, `circle`, any `mdi:` icon, or any url with an svg or png image this will be the shape of the indicator |
-| size     | number     | **Optional**     | v3.0.0                       | YAML                          | Size of indicator in pixels, only for mdi icon and image, not for native indicators (default=19)                                                                                                                                           |
-| radius   | number     | **Optional**     | v3.0.0                       | YAML                          | 0 to 90, distance to the center of the compass to the indicator (default=70)                                                                                          |
+| size     | number     | **Optional**     | v3.0.0                       | YAML                          | Size of indicator in pixels, only for mdi icon and image, not for native indicators (default=19)                                                         |
+| radius   | number     | **Optional**     | v3.0.0                       | YAML                          | 0 to 90, distance to the center of the compass to the indicator (default=70)                                                                             |
 
 #### Indicator object examples
 
