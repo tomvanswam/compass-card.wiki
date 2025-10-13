@@ -60,26 +60,3 @@ indicator_sensors:
     indicator:
       image: circle
 ```
-
-## A tap_action action has to be provided
-
-v2.0.0 +
-
-Previously this was possible:
-```yaml
-type: custom:compass-card
-tap_action:
-  entity: sensor.grossenzersdorf_wind_speed
-```
-
-This has to be expanded to
-
-v3.0.0 +
-
-```yaml
-type: custom:compass-card
-tap_action:
-tap_action:
-  action: more-info
-  entity: sensor.grossenzersdorf_wind_speed
-```
