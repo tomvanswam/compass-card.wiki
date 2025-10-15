@@ -543,7 +543,3 @@ value_sensors:
   - sensor: sensor.friends_distance
 language: pt
 ```
-
-### More YAML examples
-
-See the [issues with the `config how-to` label](https://github.com/tomvanswam/compass-card/issues?q=label%3A%22config+how-to%22) for more configuration examples.
