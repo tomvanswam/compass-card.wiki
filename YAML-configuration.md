@@ -3,7 +3,9 @@
 ```yaml
 type: custom:compass-card
 indicator_sensors:
-  - sensor: sensor.wind_dir
+  - sensor: sun.sun
+    indicator:
+       image: circle
 ```
 
 ## Lovelace Examples
@@ -535,10 +537,11 @@ Example for Portugese abbreviations (regardless of Home Assistant language setti
 type: custom:compass-card
 indicator_sensors:
   - sensor: sensor.friends_direction
+    indicator:
+      image: mdi:person
 value_sensors:
   - sensor: sensor.friends_distance
-compass:
-  language: pt
+language: pt
 ```
 
 ### More YAML examples
