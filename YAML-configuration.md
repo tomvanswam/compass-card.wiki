@@ -38,8 +38,7 @@ entities:
   - input_number.testinputnumber
   - input_number.testboolean
 ```
-
-https://github.com/tomvanswam/compass-card/wiki/images/template_example_1.mp4
+![alt](https://github.com/tomvanswam/compass-card/wiki/images/template_example_1.mp4)
 
 
 
