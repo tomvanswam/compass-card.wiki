@@ -39,6 +39,6 @@ entities:
   - input_number.testboolean
 ```
 
-https://github.com/user-attachments/assets/3aa2d249-b685-4296-af19-7f187e2bd4c5
+![Default](https://github.com/tomvanswam/compass-card/wiki/images/template_example_1.mp4?raw=true)
 
 
