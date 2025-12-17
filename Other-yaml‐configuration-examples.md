@@ -43,7 +43,8 @@ https://github.com/user-attachments/assets/d1dbd35b-54a1-4e5f-9004-c1e0bf66173c
 
 ## Dynamic style (bands)
 The below example shows how to change the indicator image based on a value from another sensor.
-In this example, sensor.moon_phase_index has a state in the form of a number, a number that aligns with the phases.
+In this example, sensor.moon_phase_index is a template sensor, based on a moon_phase integration which presents the phase/state in the form of a number.
+
 ![Default](https://github.com/tomvanswam/compass-card/wiki/images/dynamic-indicator-example-1a.png?raw=true)
 ```
 type: custom:compass-card
@@ -127,6 +128,7 @@ value_sensors:
   - sensor: ""
 ```
 
+![Default](https://github.com/tomvanswam/compass-card/wiki/images/dynamic-indicator-example-1b.png?raw=true)
 
 
 
