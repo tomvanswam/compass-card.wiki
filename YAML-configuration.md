@@ -39,11 +39,6 @@ entities:
   - input_number.testboolean
 ```
 
-[▶ Watch video](https://raw.githubusercontent.com/wiki/tomvanswam/compass-card/images/template_example_1.mp4)
-
-
-
-
 https://github.com/user-attachments/assets/d1dbd35b-54a1-4e5f-9004-c1e0bf66173c
 
 
