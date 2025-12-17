@@ -39,7 +39,7 @@ entities:
   - input_number.testboolean
 ```
 <video controls width="800">
-  <source src="https://github.com/tomvanswam/compass-card/wiki/tomvanswam/compass-card/images/template_example_1.mp4" type="video/mp4">
+  <source src="https://github.com/tomvanswam/compass-card/wiki/images/template_example_1.mp4" type="video/mp4">
 </video>
 
 
