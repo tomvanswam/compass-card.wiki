@@ -38,7 +38,7 @@ entities:
   - input_number.testinputnumber
   - input_number.testboolean
 ```
-<video controls width="800">
+<video>
   <source src="https://raw.githubusercontent.com/wiki/tomvanswam/compass-card/images/template_example_1.mp4" type="video/mp4">
 </video>
 
