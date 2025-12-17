@@ -1,4 +1,4 @@
-
+This page provides some examples on more complex configurations that require yaml editing
 
 ## Using Templates
 In case the configation options are still not sufficient or you need to invoke external triggers, you can embed the card to enable templating
