@@ -41,4 +41,92 @@ entities:
 
 https://github.com/user-attachments/assets/d1dbd35b-54a1-4e5f-9004-c1e0bf66173c
 
+## Dynamic style (bands)
+The below example shows how to change the indicator image based on a value from another sensor.
+In this example, sensor.moon_phase_index has a state in the form of a number, a number that aligns with the phases.
+![Default](https://github.com/tomvanswam/compass-card/wiki/images/dynamic-indicator-example-1a.png?raw=true)
+```
+type: custom:compass-card
+card_mod:
+  style: |
+    ha-card {
+      background: none;
+      border-width: 0px !important;
+    }
+    circle {
+        stroke-width: 0px
+      }
+indicator_sensors:
+  - sensor: sun.sun
+    attribute: azimuth
+    indicator:
+      image: /local/pictures/sun_1.png
+      radius: 10
+      size: 30
+      color: orange
+      show: false
+      dynamic_style:
+        sensor: sun.sun
+        attribute: elevation
+        bands:
+          - from_value: 0
+            radius: 90
+            show: true
+    state_abbreviation:
+      show: false
+  - sensor: sensor.moon_api
+    attribute: moon_azimuth
+    state_abbreviation:
+      show: false
+    indicator:
+      size: 20
+      show: false
+      image: mdi:abacus
+      dynamic_style:
+        sensor: sensor.moon_phase_index
+        bands:
+          - from_value: 0
+            radius: 80
+            show: true
+            image: /local/pictures/moon_phases/new_moon.png
+          - from_value: 1
+            show: true
+            image: /local/pictures/moon_phases/waxing_crescent.png
+          - from_value: 2
+            show: true
+            image: /local/pictures/moon_phases/first_quarter.png
+          - from_value: 3
+            show: true
+            image: /local/pictures/moon_phases/waxing_gibbous.png
+          - from_value: 4
+            show: true
+            image: /local/pictures/moon_phases/full_moon.png
+          - from_value: 5
+            show: true
+            image: /local/pictures/moon_phases/waning_gibbous.png
+          - from_value: 6
+            show: true
+            image: /local/pictures/moon_phases/last_quarter.png
+          - from_value: 7
+            show: true
+            image: /local/pictures/moon_phases/waning_crescent.png
+compass:
+  circle:
+    background_image: |
+      /local/pictures/earth_rotating.gif
+    show: false
+  north:
+    show: true
+  east:
+    show: true
+  west:
+    show: true
+  south:
+    show: true
+value_sensors:
+  - sensor: ""
+```
+
+
+
 
